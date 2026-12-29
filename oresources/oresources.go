@@ -171,7 +171,7 @@ func NewIAMLookupClient(ctx context.Context, url string, opts ...IAMClientOption
 	client, err := idtoken.NewClient(ctx, url, opts...)
 	if err != nil {
 		errStr := err.Error()
-		if !strings.HasPrefix(errStr, "idtoken: unsupported credentials type") && !strings.HasPrefix(errStr, "google: could not find default credentials") {
+		if !strings.HasPrefix(errStr, "idtoken: unsupported credentials type") && !strings.Contains(errStr, "could not find default credentials") {
 			return nil, fmt.Errorf("unable to create iam client: %w", err)
 		}
 
