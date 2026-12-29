@@ -23,8 +23,8 @@ github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2 h1:aBangftG7EVZoUb69Os
 github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2/go.mod h1:qwXFYgsP6T7XnJtbKlf1HP8AjxZZyzxMmc+Lq5GjlU4=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
-github.com/entur/go-logging v1.6.0 h1:J1fyHPYJR0/Z8artYVYsXGgH+t/FIZmm8p3z2vMUXl0=
-github.com/entur/go-logging v1.6.0/go.mod h1:nL3/XtqAWjogwd9GPTeBGBFr1XFWrI2efpIcJGsoFI4=
+github.com/entur/go-logging v1.7.0 h1:u5a8Hbn0mzc40iUeVRjQMl0WDJmsBsp1RtHUGNDX5Jc=
+github.com/entur/go-logging v1.7.0/go.mod h1:bynDALLdEHHuUIcKHKesM/qmlD0JY5ZUpu4n09QAk7s=
 github.com/envoyproxy/go-control-plane v0.9.0/go.mod h1:YTl/9mNaCwkRvm6d1a2C3ymFceY/DCBVvsKhRF0iEA4=
 github.com/envoyproxy/go-control-plane v0.9.1-0.20191026205805-5f8ba28d4473/go.mod h1:YTl/9mNaCwkRvm6d1a2C3ymFceY/DCBVvsKhRF0iEA4=
 github.com/envoyproxy/go-control-plane v0.9.4/go.mod h1:6rpuAdCZL397s3pYoYcLgu1mIlRU8Am5FuJP05cCM98=
